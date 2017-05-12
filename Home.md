@@ -4,6 +4,8 @@ Welcome to the startcloud wiki!
 https://es.xiaoleilu.com/010_Intro/05_What_is_it.html
 
 2.redis/memcache/
+
 3.python/c++/c/java
+
 4.tensorflow 
 
